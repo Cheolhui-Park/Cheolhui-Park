@@ -24,4 +24,4 @@ I am an interdisciplinary engineer at **Inha University** majoring in Materials 
 ## 📫 Let's Connect
 * **Email:** pch001014@gmail.com
 * **Portfolio:** [Notion Portfolio](https://www.notion.so/Cheolhui-Park-Materials-Science-JavaScript-Developer-32e71b46795180a5ad61cac2055045b2?source=copy_link)
-* **LinkedIn:** [Link to your LinkedIn profile]
+* **LinkedIn:** [https://www.notion.so/Cheolhui-Park-Materials-Science-JavaScript-Developer-32e71b46795180a5ad61cac2055045b2?source=copy_link]
